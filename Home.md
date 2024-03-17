@@ -8,7 +8,9 @@ This library currently allows the user to create an image starting from:
 
 The resulting image can then be modified by adding some lines of text. These lines of text must be specified in the JSON input file by means of a JSON array called *stats*.
 
-It also allows the user to create a video by mixing images and audio files and by concatenating already existing videos with one another.
+It also allows the user to:
+1. create a video by mixing images and audio files and by concatenating already existing videos with one another;
+2. transcode videos.
 
 # How to use the library
 This library requires FFmpeg to be installed on the Operating System, however the installation differs much between the different OSs existing on the market.
