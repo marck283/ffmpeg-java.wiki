@@ -22,3 +22,6 @@ Linux users can install FFmpeg by typing `sudo apt install ffmpeg` in a terminal
 FFmpeg can be installed on Windows by using *vcpkg*. See [here](https://trac.ffmpeg.org/wiki/CompilationGuide/vcpkg) to know how to compile FFmpeg on Windows. However, care should also be exercised should the user need to compile the C and C++ sources given with this library. To solve this problem, follow the proper guidelines to know how to compile those source files with any of the compilation or build systems already available.
 
 # How does the library work
+
+# Known issues
+We are currently experiencing issues with the MP4 container on Ubuntu 24.04. These issues are due to the fact that the MP4 container does not apply audio/video synchronization when FFmpeg tries to merge two or more videos together.
