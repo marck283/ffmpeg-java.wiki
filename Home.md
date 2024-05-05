@@ -24,4 +24,4 @@ FFmpeg can be installed on Windows by using *vcpkg*. See [here](https://trac.ffm
 # How does the library work
 
 # Known issues
-We are currently experiencing issues with the MP4 container on Ubuntu 24.04. These issues are due to the fact that the MP4 container does not apply audio/video synchronization when FFmpeg tries to merge two or more videos together.
+We are currently experiencing issues with the MP4 container on Ubuntu 24.04 while using the MPV video player. These issues arise from the fact that there is no proper option to synchronize audio and video in FFmpeg that allow the audio track to start at specific timestamps.
