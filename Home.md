@@ -10,7 +10,8 @@ The resulting image can then be modified by adding some lines of text. These lin
 
 It also allows the user to:
 1. create a video by mixing images and audio files and by concatenating already existing videos with one another;
-2. transcode videos.
+2. transcode videos;
+3. perform transitions.
 
 # How to use the library
 This library requires FFmpeg to be installed on the Operating System, however the installation differs much between the different OSs existing on the market.
