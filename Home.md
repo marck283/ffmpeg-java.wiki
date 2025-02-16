@@ -13,7 +13,7 @@ It also allows the user to:
 2. transcode videos;
 3. perform transitions.
 
-# How to use the library
+# How to install the library
 This library requires FFmpeg to be installed on the Operating System, however the installation differs much between the different OSs existing on the market.
 
 ## Linux installation
