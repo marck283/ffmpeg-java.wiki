@@ -23,16 +23,3 @@ Linux users can install FFmpeg by typing `sudo apt install ffmpeg` in a terminal
 FFmpeg can be installed on Windows by using *vcpkg*. This way, the sources given in this repository can be compiled using CMake because VCPKG will download specific files that allow CMake to find the FFmpeg binaries. See [here](https://trac.ffmpeg.org/wiki/CompilationGuide/vcpkg) to know how to compile FFmpeg on Windows.
 
 However, care should also be exercised should the user need to compile the C and C++ sources given with this library. To solve this problem, follow the proper guidelines to know how to compile those source files with any of the compilation or build systems already available.
-
-# How does the library work
-
-## Audio creation
-
-## Video creation
-
-## Track merging
-
-## Transitions
-
-# Known issues
-We are currently experiencing issues with the MP4 container on Ubuntu 24.04 while using the MPV video player. These issues arise from the fact that there is no proper option to synchronize audio and video in FFmpeg that allows the audio track to start at specific timestamps.
